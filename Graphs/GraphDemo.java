@@ -31,7 +31,7 @@ public class GraphDemo {
 
 
         boolean isAdded6 = myGraph.addEdge(5, 6);
-        
+
 
         
 
@@ -45,6 +45,16 @@ public class GraphDemo {
         System.out.println();
         System.out.println("Graph After removing edge is: ");
         myGraph.display();
+
+
+
+
+        GraphUsingAdjacencyList graph = new GraphUsingAdjacencyList(5);
+        graph.addEdge(1, 4);
+        graph.addEdge(4, 2);
+        graph.addEdge(1, 3);
+
+        graph.displayGraph();
     }
 }
 
