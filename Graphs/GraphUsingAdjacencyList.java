@@ -58,15 +58,20 @@ public class GraphUsingAdjacencyList {
         }
 
         // removing path from src to dest
-        // if(list[src])
+        if(list[src] != null && list[src].data == dest){
+            list[src] = list[src].next;
+            if(list[dest] != null && list[dest].data == src)
+                list[dest] = list[dest].next;
+        }else{
+            System.out.println("No path exists from "+src+" to "+dest);
+        }
+
 
     }
 
     public void displayGraph(){
         for(int i = 0; i < list.length; ++i){
             Node node = list[i];
-            // if(node != null)
-            //     System.out.println("Neighbours of "+node.data);
 
 
             while(node != null){

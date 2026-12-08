@@ -55,6 +55,10 @@ public class GraphDemo {
         graph.addEdge(1, 3);
 
         graph.displayGraph();
+
+        graph.removeEdge(4, 3);
+
+        graph.displayGraph();
     }
 }
 
